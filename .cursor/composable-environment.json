@@ -1,0 +1,3 @@
+{
+  "install": "echo 'this is the environment install script'"
+}
